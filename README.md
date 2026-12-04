@@ -1,4 +1,4 @@
-[<h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
+<h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
 <h3>Name: DODLA SUSMITHA </h3>
 <h3>Register Number: 212224110016 </h3>
 <H3>Aim:</H3>
