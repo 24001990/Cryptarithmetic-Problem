@@ -132,4 +132,3 @@ else:
 
 <h2>Result:</h2>
 <p> Thus a Cryptarithmetic Problem was solved using Python successfully</p>
-](https://github.com/24001990/-Alpha-beta-pruning-of-Minimax-Search-Algorithm/blob/main/README.md)
